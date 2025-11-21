@@ -3,7 +3,7 @@
 ---
 
 Live Demo
-
+https://taskmanager-oxk9.onrender.com
 ---
 
 A secure and scalable backend for a Todo Manager application.  
@@ -66,7 +66,7 @@ http://localhost:3000/api
 🛠️ Installation & Local Setup for Backend
 
 1️⃣ Clone the repository
-git clone <your-repo-url>
+git clone https://github.com/Coder-Nidhi-07/TaskManager
 cd backend
 
 2️⃣ Install dependencies
